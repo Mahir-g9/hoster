@@ -56,17 +56,6 @@ document.getElementById('skeleton-overlay').style.display = 'flex';
         .catch(() => {});
     });
 })();
-</script>
-
-<script src="addon/lint/lint.js"></script>
-<link rel="stylesheet" href="addon/lint/lint.css">
-<script src="addon/lint/javascript-lint.js"></script>
-<script src="https://unpkg.com/jshint/dist/jshint.js"></script><script src="addon/search/searchcursor.js"></script>
-<script src="addon/search/match-highlighter.js"></script>
-<script src="addon/dialog/dialog.js"></script>
-<link rel="stylesheet" href="addon/dialog/dialog.css"><script src="addon/hint/show-hint.js"></script>
-<link rel="stylesheet" href="addon/hint/show-hint.css">
-  <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
     import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
     import { 
